@@ -1,0 +1,242 @@
+[
+ {
+  "question": "What are today's forecast max/min temperature and precipitation sum for Kashan, Iran?",
+  "reference_answer": {
+   "date": "2026-12-23",
+   "temp_max_c": 7.5,
+   "temp_min_c": 0.5,
+   "precipitation_mm": 0.0
+  },
+  "source": "Open-Meteo forecast API",
+  "mission": "06 Resources and Agriculture",
+  "verification": "Re-query Open-Meteo with city coordinates; allow ±1.5C / ±1mm tolerance for model updates."
+ },
+ {
+  "question": "What are today's forecast max/min temperature and precipitation sum for Tehran, Iran?",
+  "reference_answer": {
+   "date": "2026-12-23",
+   "temp_max_c": 6.4,
+   "temp_min_c": -0.9,
+   "precipitation_mm": 0.0
+  },
+  "source": "Open-Meteo forecast API",
+  "mission": "06 Resources and Agriculture",
+  "verification": "Re-query Open-Meteo with city coordinates; allow ±1.5C / ±1mm tolerance for model updates."
+ },
+ {
+  "question": "What are today's forecast max/min temperature and precipitation sum for Isfahan, Iran?",
+  "reference_answer": {
+   "date": "2026-12-23",
+   "temp_max_c": 7.5,
+   "temp_min_c": -3.9,
+   "precipitation_mm": 0.0
+  },
+  "source": "Open-Meteo forecast API",
+  "mission": "06 Resources and Agriculture",
+  "verification": "Re-query Open-Meteo with city coordinates; allow ±1.5C / ±1mm tolerance for model updates."
+ },
+ {
+  "question": "What are today's forecast max/min temperature and precipitation sum for Shiraz, Iran?",
+  "reference_answer": {
+   "date": "2026-12-23",
+   "temp_max_c": 11.5,
+   "temp_min_c": -0.9,
+   "precipitation_mm": 0.0
+  },
+  "source": "Open-Meteo forecast API",
+  "mission": "06 Resources and Agriculture",
+  "verification": "Re-query Open-Meteo with city coordinates; allow ±1.5C / ±1mm tolerance for model updates."
+ },
+ {
+  "question": "What are today's forecast max/min temperature and precipitation sum for Mashhad, Iran?",
+  "reference_answer": {
+   "date": "2026-12-23",
+   "temp_max_c": 1.2,
+   "temp_min_c": -3.7,
+   "precipitation_mm": 0.0
+  },
+  "source": "Open-Meteo forecast API",
+  "mission": "06 Resources and Agriculture",
+  "verification": "Re-query Open-Meteo with city coordinates; allow ±1.5C / ±1mm tolerance for model updates."
+ },
+ {
+  "question": "What are today's forecast max/min temperature and precipitation sum for Tabriz, Iran?",
+  "reference_answer": {
+   "date": "2026-12-23",
+   "temp_max_c": 2.2,
+   "temp_min_c": -5.7,
+   "precipitation_mm": 0.0
+  },
+  "source": "Open-Meteo forecast API",
+  "mission": "06 Resources and Agriculture",
+  "verification": "Re-query Open-Meteo with city coordinates; allow ±1.5C / ±1mm tolerance for model updates."
+ },
+ {
+  "question": "What are today's forecast max/min temperature and precipitation sum for Ahvaz, Iran?",
+  "reference_answer": {
+   "date": "2026-12-23",
+   "temp_max_c": 16.5,
+   "temp_min_c": 5.7,
+   "precipitation_mm": 0.0
+  },
+  "source": "Open-Meteo forecast API",
+  "mission": "06 Resources and Agriculture",
+  "verification": "Re-query Open-Meteo with city coordinates; allow ±1.5C / ±1mm tolerance for model updates."
+ },
+ {
+  "question": "What are today's forecast max/min temperature and precipitation sum for Qom, Iran?",
+  "reference_answer": {
+   "date": "2026-12-23",
+   "temp_max_c": 7.7,
+   "temp_min_c": 0.2,
+   "precipitation_mm": 0.0
+  },
+  "source": "Open-Meteo forecast API",
+  "mission": "06 Resources and Agriculture",
+  "verification": "Re-query Open-Meteo with city coordinates; allow ±1.5C / ±1mm tolerance for model updates."
+ },
+ {
+  "question": "What are today's forecast max/min temperature and precipitation sum for Kerman, Iran?",
+  "reference_answer": {
+   "date": "2026-12-23",
+   "temp_max_c": 9.1,
+   "temp_min_c": -5.8,
+   "precipitation_mm": 0.0
+  },
+  "source": "Open-Meteo forecast API",
+  "mission": "06 Resources and Agriculture",
+  "verification": "Re-query Open-Meteo with city coordinates; allow ±1.5C / ±1mm tolerance for model updates."
+ },
+ {
+  "question": "What are today's forecast max/min temperature and precipitation sum for Yazd, Iran?",
+  "reference_answer": {
+   "date": "2026-12-23",
+   "temp_max_c": 7.7,
+   "temp_min_c": -3.7,
+   "precipitation_mm": 0.0
+  },
+  "source": "Open-Meteo forecast API",
+  "mission": "06 Resources and Agriculture",
+  "verification": "Re-query Open-Meteo with city coordinates; allow ±1.5C / ±1mm tolerance for model updates."
+ },
+ {
+  "question": "What are today's forecast max/min temperature and precipitation sum for Rasht, Iran?",
+  "reference_answer": {
+   "date": "2026-12-23",
+   "temp_max_c": 9.6,
+   "temp_min_c": 7.4,
+   "precipitation_mm": 2.6
+  },
+  "source": "Open-Meteo forecast API",
+  "mission": "06 Resources and Agriculture",
+  "verification": "Re-query Open-Meteo with city coordinates; allow ±1.5C / ±1mm tolerance for model updates."
+ },
+ {
+  "question": "What are today's forecast max/min temperature and precipitation sum for Bandar Abbas, Iran?",
+  "reference_answer": {
+   "date": "2026-12-23",
+   "temp_max_c": 23.2,
+   "temp_min_c": 7.8,
+   "precipitation_mm": 0.0
+  },
+  "source": "Open-Meteo forecast API",
+  "mission": "06 Resources and Agriculture",
+  "verification": "Re-query Open-Meteo with city coordinates; allow ±1.5C / ±1mm tolerance for model updates."
+ },
+ {
+  "question": "What are today's forecast max/min temperature and precipitation sum for Zahedan, Iran?",
+  "reference_answer": {
+   "date": "2026-12-23",
+   "temp_max_c": 7.3,
+   "temp_min_c": -5.4,
+   "precipitation_mm": 0.0
+  },
+  "source": "Open-Meteo forecast API",
+  "mission": "06 Resources and Agriculture",
+  "verification": "Re-query Open-Meteo with city coordinates; allow ±1.5C / ±1mm tolerance for model updates."
+ },
+ {
+  "question": "What are today's forecast max/min temperature and precipitation sum for Ardabil, Iran?",
+  "reference_answer": {
+   "date": "2026-12-23",
+   "temp_max_c": 2.0,
+   "temp_min_c": -4.7,
+   "precipitation_mm": 0.0
+  },
+  "source": "Open-Meteo forecast API",
+  "mission": "06 Resources and Agriculture",
+  "verification": "Re-query Open-Meteo with city coordinates; allow ±1.5C / ±1mm tolerance for model updates."
+ },
+ {
+  "question": "What are today's forecast max/min temperature and precipitation sum for Hamedan, Iran?",
+  "reference_answer": {
+   "date": "2026-12-23",
+   "temp_max_c": 23.7,
+   "temp_min_c": 11.4,
+   "precipitation_mm": 0.0
+  },
+  "source": "Open-Meteo forecast API",
+  "mission": "06 Resources and Agriculture",
+  "verification": "Re-query Open-Meteo with city coordinates; allow ±1.5C / ±1mm tolerance for model updates."
+ },
+ {
+  "question": "What are today's forecast max/min temperature and precipitation sum for Arak, Iran?",
+  "reference_answer": {
+   "date": "2026-12-23",
+   "temp_max_c": -2.0,
+   "temp_min_c": -5.9,
+   "precipitation_mm": 0.0
+  },
+  "source": "Open-Meteo forecast API",
+  "mission": "06 Resources and Agriculture",
+  "verification": "Re-query Open-Meteo with city coordinates; allow ±1.5C / ±1mm tolerance for model updates."
+ },
+ {
+  "question": "What are today's forecast max/min temperature and precipitation sum for Qazvin, Iran?",
+  "reference_answer": {
+   "date": "2026-12-23",
+   "temp_max_c": 6.8,
+   "temp_min_c": -2.5,
+   "precipitation_mm": 0.0
+  },
+  "source": "Open-Meteo forecast API",
+  "mission": "06 Resources and Agriculture",
+  "verification": "Re-query Open-Meteo with city coordinates; allow ±1.5C / ±1mm tolerance for model updates."
+ },
+ {
+  "question": "What are today's forecast max/min temperature and precipitation sum for Zanjan, Iran?",
+  "reference_answer": {
+   "date": "2026-12-23",
+   "temp_max_c": -3.2,
+   "temp_min_c": -5.8,
+   "precipitation_mm": 0.0
+  },
+  "source": "Open-Meteo forecast API",
+  "mission": "06 Resources and Agriculture",
+  "verification": "Re-query Open-Meteo with city coordinates; allow ±1.5C / ±1mm tolerance for model updates."
+ },
+ {
+  "question": "What are today's forecast max/min temperature and precipitation sum for Sari, Iran?",
+  "reference_answer": {
+   "date": "2026-12-23",
+   "temp_max_c": 12.0,
+   "temp_min_c": 5.9,
+   "precipitation_mm": 0.9
+  },
+  "source": "Open-Meteo forecast API",
+  "mission": "06 Resources and Agriculture",
+  "verification": "Re-query Open-Meteo with city coordinates; allow ±1.5C / ±1mm tolerance for model updates."
+ },
+ {
+  "question": "What are today's forecast max/min temperature and precipitation sum for Gorgan, Iran?",
+  "reference_answer": {
+   "date": "2026-12-23",
+   "temp_max_c": 10.6,
+   "temp_min_c": 6.2,
+   "precipitation_mm": 0.3
+  },
+  "source": "Open-Meteo forecast API",
+  "mission": "06 Resources and Agriculture",
+  "verification": "Re-query Open-Meteo with city coordinates; allow ±1.5C / ±1mm tolerance for model updates."
+ }
+]
